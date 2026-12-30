@@ -98,6 +98,22 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text
 .mascot-wrap{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0 auto 8px}
 .mascot{width:148px;height:148px;object-fit:cover;border-radius:50%;border:3px solid rgba(47,123,255,.65);box-shadow:0 24px 60px rgba(47,123,255,.35),0 18px 40px rgba(0,0,0,.6);animation:mascotFloat 4.2s ease-in-out infinite}
 @keyframes mascotFloat{0%,100%{transform:translateY(0) rotate(-2.5deg)}50%{transform:translateY(-14px) rotate(2.5deg)}}
+
+section{scroll-margin-top:84px}
+.role-line{min-height:2.2em;font-size:clamp(1.05rem,2.8vw,1.45rem);font-weight:800;color:#dbe7ff;margin-top:10px}
+.role-line .caret{display:inline-block;width:3px;height:1.05em;background:var(--sky);vertical-align:-.15em;margin-inline-start:4px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.stat .num{font-variant-numeric:tabular-nums}
+.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1020px;margin:0 auto}
+.skill-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 16px;text-align:center;transition:.25s}
+.skill-card:hover{transform:translateY(-4px);border-color:rgba(47,123,255,.55)}
+.skill-card .ic{width:46px;height:46px;margin:0 auto 10px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:rgba(47,123,255,.12);border:1px solid rgba(47,123,255,.4)}
+.skill-card .ic svg{width:24px;height:24px;stroke:var(--sky);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.skill-card .sn{font-weight:800;direction:ltr}
+.skill-card .sd{color:var(--muted);font-size:.83rem;margin-top:2px}
+@media(max-width:900px){.skill-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){.role-line .caret{animation:none}.reveal{transition:none;opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.mascot{animation:none}.badge i{animation:none}html{scroll-behavior:auto}}
 @media(max-width:900px){.projects,.certs{grid-template-columns:repeat(2,1fr)}.about-grid,.featured{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.nav-links a{display:none}}
 @media(max-width:560px){.projects,.certs{grid-template-columns:1fr}.hero{padding:64px 0 50px}.featured .f-body{padding:30px 24px}.panel{padding:24px}}
@@ -110,6 +126,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text
 <div class="nav-links">
 <a href="#about" data-ar="من أنا" data-en="About">من أنا</a>
 <a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+<a href="#skills" data-ar="مهاراتي" data-en="Skills">مهاراتي</a>
 <a href="#certs" data-ar="الشهادات" data-en="Certificates">الشهادات</a>
 <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
 <button class="lang-btn" id="langBtn" onclick="toggleLang()">English</button>
@@ -120,16 +137,17 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text
 <div class="mascot-wrap"><img class="mascot" src="frog.webp" alt="الضفدع" width="148" height="148"></div>
 <div class="badge"><i></i><span data-ar="أمن سيبراني" data-en="Cybersecurity">أمن سيبراني</span></div>
 <h1><span data-ar="مصعب" data-en="Mosab">مصعب</span> <span class="grad" data-ar="الأحمد" data-en="Al Ahmed">الأحمد</span></h1>
+<div class="role-line"><span id="roleText"></span><span class="caret"></span></div>
 <p class="hero-sub" data-ar="عندي <b>تسع أدوات أمنية</b> منشورة على GitHub، كلها مفتوحة المصدر ومختبَرة. وبنيت تطبيق تواصل كامل للأندرويد. وترتيبي <b>740 عالمياً</b> في منافسات Gray Swan لأمن الذكاء الاصطناعي." data-en="I have <b>nine open-source security tools</b> on GitHub, all tested. I also built a full Android social app. And I rank <b>#740 worldwide</b> on Gray Swan, the AI red-teaming arena.">عندي <b>تسع أدوات أمنية</b> منشورة على GitHub، كلها مفتوحة المصدر ومختبَرة. وبنيت تطبيق تواصل كامل للأندرويد. وترتيبي <b>740 عالمياً</b> في منافسات Gray Swan لأمن الذكاء الاصطناعي.</p>
 <div class="cta">
 <a class="btn btn-primary" href="#projects" data-ar="شاهد أعمالي" data-en="See my work">شاهد أعمالي</a>
 <a class="btn btn-ghost" href="https://github.com/mosab7x987" target="_blank" rel="noopener">GitHub · mosab7x987</a>
 </div>
 <div class="stats">
-<div class="stat reveal"><div class="num">9</div><div class="lbl" data-ar="أدوات منشورة" data-en="Tools published">أدوات منشورة</div></div>
-<div class="stat reveal"><div class="num">700</div><div class="lbl" data-ar="اختبار ناجح" data-en="Tests passing">اختبار ناجح</div></div>
-<div class="stat reveal"><div class="num">10<span>/10</span></div><div class="lbl" data-ar="مشروعي الختامي في CS50 هارفارد" data-en="My Harvard CS50 final project">مشروعي الختامي في CS50 هارفارد</div></div>
-<div class="stat reveal"><div class="num">#740</div><div class="lbl" data-ar="ترتيبي العالمي في Gray Swan" data-en="My global rank on Gray Swan">ترتيبي العالمي في Gray Swan</div></div>
+<div class="stat reveal"><div class="num" data-count="9">0</div><div class="lbl" data-ar="أدوات منشورة" data-en="Tools published">أدوات منشورة</div></div>
+<div class="stat reveal"><div class="num" data-count="700">0</div><div class="lbl" data-ar="اختبار ناجح" data-en="Tests passing">اختبار ناجح</div></div>
+<div class="stat reveal"><div class="num"><span data-count="10">0</span><span>/10</span></div><div class="lbl" data-ar="مشروعي الختامي في CS50 هارفارد" data-en="My Harvard CS50 final project">مشروعي الختامي في CS50 هارفارد</div></div>
+<div class="stat reveal"><div class="num">#<span data-count="740">0</span></div><div class="lbl" data-ar="ترتيبي العالمي في Gray Swan" data-en="My global rank on Gray Swan">ترتيبي العالمي في Gray Swan</div></div>
 </div>
 </header>
 </div>
@@ -167,7 +185,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text
 <div class="sec-tag">Android App</div>
 <h3>QLink</h3>
 <p data-ar="تطبيق تواصل للأندرويد بنيته من الصفر. رسائل مشفرة، مكالمات صوت وفيديو، مجموعات وقصص وريلز وألعاب مع الأصدقاء، وفيه مساعد ذكاء اصطناعي. يشتغل بالعربية والإنجليزية والكردية." data-en="An Android social app I built from scratch. Encrypted messages, voice and video calls, groups, stories, reels, games with friends, and an AI assistant inside. It runs in Arabic, English and Kurmanji.">تطبيق تواصل للأندرويد بنيته من الصفر. رسائل مشفرة، مكالمات صوت وفيديو، مجموعات وقصص وريلز وألعاب مع الأصدقاء، وفيه مساعد ذكاء اصطناعي. يشتغل بالعربية والإنجليزية والكردية.</p>
-<div class="feat-list"><span class="tag">E2E Encryption</span><span class="tag">Voice / Video Calls</span><span class="tag">Groups</span><span class="tag">Reels</span><span class="tag">AI Assistant</span><span class="tag">AR · EN · Kurmanji</span></div>
+<div class="feat-list"><span class="tag">E2E Encryption</span><span class="tag">Voice / Video Calls</span><span class="tag">Groups</span><span class="tag">Reels</span><span class="tag">AI Assistant</span><span class="tag">AR · EN · Kurmanji</span><span class="tag">React Native</span><span class="tag">Supabase</span><span class="tag">Firebase</span></div>
 <a class="btn btn-primary" href="https://mosab7x987.github.io/qlink-download/" target="_blank" rel="noopener" data-ar="حمّل QLink" data-en="Download QLink">حمّل QLink</a>
 </div></div>
 
@@ -184,7 +202,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text
 <section id="skills">
 <div class="sec-head reveal"><div class="sec-tag">Skills</div>
 <h2 data-ar="مهاراتي" data-en="Skills">مهاراتي</h2></div>
-<div class="skills reveal" id="skillGrid"></div>
+<div class="skill-grid" id="skillGrid"></div>
 </section>
 
 <section id="contact" class="contact">
@@ -204,15 +222,15 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text
 
 <script>
 const projects=[
-{name:"PhishLens",repo:"phishlens",ar:"يفحص روابط ورسائل التصيّد بالعربية والإنجليزية. يكشف تشابه الأحرف وتقليد العلامات التجارية، ويعطيك درجة خطر مع أسبابها.",en:"Checks phishing links and messages in Arabic and English. Catches lookalike characters and brand impersonation, then scores the risk and shows why.",tags:["Python","Phishing","Arabic","URL Analysis"]},
-{name:"LeakWatch",repo:"leakwatch",ar:"يولّد النطاقات المقلّدة لعلامتك ويرتّبها حسب الخطر، حتى تعرف أيها يستحق المتابعة. وفيه فحص مباشر اختياري.",en:"Generates lookalike domains for your brand and ranks them by risk, so you know which ones to watch. Live checks are optional.",tags:["Python","Brand Protection","Threat Intel"]},
-{name:"LLM Firewall",repo:"llm-firewall",ar:"يكشف محاولات حقن الأوامر وكسر قيود نماذج الذكاء الاصطناعي، بالعربية والإنجليزية. حتى الحمولات المرمّزة والمهرّبة باليونيكود.",en:"Detects prompt injection and jailbreak attempts in Arabic and English, including encoded payloads and unicode smuggling.",tags:["Python","LLM Security","Arabic"]},
-{name:"APEX",repo:"apex",ar:"أداة لصيادي الثغرات. استطلاع وصيد ثغرات وربط سلاسل الهجوم، وتقارير تقدر ترسلها لمنصات المكافآت.",en:"Built for bug bounty hunters. Recon, vulnerability hunting, attack-chain correlation, and reports you can send to bounty platforms.",tags:["Python","Recon","Attack Chains","SARIF"]},
-{name:"AgentRedTeam",repo:"agentredteam",ar:"يختبر وكلاء الذكاء الاصطناعي بهجمات حقن أوامر حقيقية ويقيس كم يصمد الوكيل. التقارير HTML وJSON.",en:"Tests LLM agents with real prompt-injection attacks and scores how well they hold up. Reports in HTML and JSON.",tags:["Python","LLM Security","Prompt Injection"]},
-{name:"APK Auditor",repo:"apk-auditor",ar:"يفحص ملف APK قبل ما تثبّته. أذونات، مكونات مكشوفة، أسرار مدمجة بالكود، وتشفير ضعيف.",en:"Checks an APK before you install it. Permissions, exported components, secrets hardcoded in the code, weak crypto.",tags:["Python","Android","Static Analysis"]},
-{name:"JS Secret Hunter",repo:"js-secret-hunter",ar:"يدوّر بملفات JavaScript على مفاتيح وتوكنات مكشوفة ونقاط داخلية ما كان لازم تظهر. الأسرار بالتقرير محجوبة.",en:"Searches JavaScript for exposed keys, tokens and internal endpoints that should not be public. Secrets are redacted in the report.",tags:["Python","Secrets","Web"]},
-{name:"CSRF Hunter",repo:"csrf-hunter",ar:"يفحص نماذج المواقع ضد CSRF: التوكن وSameSite وOrigin. وإذا لقى ثغرة، يجهّز لك إثبات مفهوم HTML.",en:"Checks web forms for CSRF: tokens, SameSite, Origin. When it finds a hole, it generates a ready HTML proof of concept.",tags:["Python","CSRF","Web"]},
-{name:"SentinelScope",repo:"sentinelscope",ar:"يفحص وضعية أمن موقعك ويعطيك تقريراً مصنفاً HTML أو JSON. بلا أي اعتماديات خارجية.",en:"Scans your site's security posture and gives a scored HTML or JSON report. No external dependencies.",tags:["Python","Web Security","Reports"]}
+{name:"PhishLens",repo:"phishlens",ar:"يفحص روابط ورسائل التصيّد بالعربية والإنجليزية. يكشف تشابه الأحرف وتقليد العلامات التجارية، ويعطيك درجة خطر مع أسبابها.",en:"Checks phishing links and messages in Arabic and English. Catches lookalike characters and brand impersonation, then scores the risk and shows why.",tags:["Python","CLI","Phishing","Arabic / English","73 tests"]},
+{name:"LeakWatch",repo:"leakwatch",ar:"يولّد النطاقات المقلّدة لعلامتك ويرتّبها حسب الخطر، حتى تعرف أيها يستحق المتابعة. وفيه فحص مباشر اختياري.",en:"Generates lookalike domains for your brand and ranks them by risk, so you know which ones to watch. Live checks are optional.",tags:["Python","CLI","Brand Protection","Threat Intel","64 tests"]},
+{name:"LLM Firewall",repo:"llm-firewall",ar:"يكشف محاولات حقن الأوامر وكسر قيود نماذج الذكاء الاصطناعي، بالعربية والإنجليزية. حتى الحمولات المرمّزة والمهرّبة باليونيكود.",en:"Detects prompt injection and jailbreak attempts in Arabic and English, including encoded payloads and unicode smuggling.",tags:["Python","CLI","LLM Security","Arabic / English","81 tests"]},
+{name:"APEX",repo:"apex",ar:"أداة لصيادي الثغرات. استطلاع وصيد ثغرات وربط سلاسل الهجوم، وتقارير تقدر ترسلها لمنصات المكافآت.",en:"Built for bug bounty hunters. Recon, vulnerability hunting, attack-chain correlation, and reports you can send to bounty platforms.",tags:["Python","CLI","Recon","Attack Chains","SARIF"]},
+{name:"AgentRedTeam",repo:"agentredteam",ar:"يختبر وكلاء الذكاء الاصطناعي بهجمات حقن أوامر حقيقية ويقيس كم يصمد الوكيل. التقارير HTML وJSON.",en:"Tests LLM agents with real prompt-injection attacks and scores how well they hold up. Reports in HTML and JSON.",tags:["Python","CLI","LLM Security","Prompt Injection","HTML / JSON"]},
+{name:"APK Auditor",repo:"apk-auditor",ar:"يفحص ملف APK قبل ما تثبّته. أذونات، مكونات مكشوفة، أسرار مدمجة بالكود، وتشفير ضعيف.",en:"Checks an APK before you install it. Permissions, exported components, secrets hardcoded in the code, weak crypto.",tags:["Python","CLI","Android","Static Analysis"]},
+{name:"JS Secret Hunter",repo:"js-secret-hunter",ar:"يدوّر بملفات JavaScript على مفاتيح وتوكنات مكشوفة ونقاط داخلية ما كان لازم تظهر. الأسرار بالتقرير محجوبة.",en:"Searches JavaScript for exposed keys, tokens and internal endpoints that should not be public. Secrets are redacted in the report.",tags:["Python","CLI","Secret Scanning","Web"]},
+{name:"CSRF Hunter",repo:"csrf-hunter",ar:"يفحص نماذج المواقع ضد CSRF: التوكن وSameSite وOrigin. وإذا لقى ثغرة، يجهّز لك إثبات مفهوم HTML.",en:"Checks web forms for CSRF: tokens, SameSite, Origin. When it finds a hole, it generates a ready HTML proof of concept.",tags:["Python","CLI","CSRF","Web","PoC"]},
+{name:"SentinelScope",repo:"sentinelscope",ar:"يفحص وضعية أمن موقعك ويعطيك تقريراً مصنفاً HTML أو JSON. بلا أي اعتماديات خارجية.",en:"Scans your site's security posture and gives a scored HTML or JSON report. No external dependencies.",tags:["Python","CLI","Web Security","HTML / JSON"]}
 ];
 const certs=[
 ["Harvard CS50","CS50 Cybersecurity","المشروع الختامي 10/10، ناجح رسمياً","Final project 10/10, official pass"],
@@ -230,7 +248,7 @@ const certs=[
 ["Dubai Future Foundation","1 Million Prompters","مليون خبير أوامر الذكاء الاصطناعي","One Million Prompters initiative"],
 ["Gray Swan Arena","Winner's Circle, #740 Global","منافسة عالمية في أمن الذكاء الاصطناعي","Global AI red-teaming competition"]
 ];
-const skills=["Penetration Testing","LLM / AI Security","Threat Intelligence","Incident Response","Android Security","Python","C++","Web Security","Network Security","ISO/IEC 27001","Prompt Engineering","React Native","TypeScript"];
+const skills=[["Python", "<svg viewBox=\"0 0 24 24\"><path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6\"/></svg>", "أدواتي التسع مكتوبة فيها", "All nine tools are written in it"], ["Linux", "<svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 9l3 3-3 3M12 15h5\"/></svg>", "بيئة شغلي اليومية", "My daily work environment"], ["SQL", "<svg viewBox=\"0 0 24 24\"><ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5\"/><path d=\"M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/></svg>", "قواعد بيانات واستعلامات", "Databases and queries"], ["Networking", "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"5\" r=\"2.5\"/><circle cx=\"5\" cy=\"19\" r=\"2.5\"/><circle cx=\"19\" cy=\"19\" r=\"2.5\"/><path d=\"M12 7.5L6 16.5M12 7.5l6 9M7.5 19h9\"/></svg>", "أساس كل فحص أمني", "The base of every security check"], ["LLM Security", "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z\"/><path d=\"M9 12l2 2 4-4\"/></svg>", "حقن أوامر وكسر قيود", "Prompt injection and jailbreaks"], ["Penetration Testing", "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/></svg>", "فحص منهجي وتقارير واضحة", "Methodical testing, clear reports"], ["Threat Intelligence", "<svg viewBox=\"0 0 24 24\"><path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>", "تتبّع تهديدات ومؤشراتها", "Tracking threats and indicators"], ["OSINT", "<svg viewBox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M21 21l-4.3-4.3\"/></svg>", "جمع معلومات من مصادر مفتوحة", "Open-source information gathering"], ["Incident Response", "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3L2 20h20z\"/><path d=\"M12 10v4M12 17.5v.5\"/></svg>", "تعامل مع الحوادث والاستجابة", "Handling and responding to incidents"], ["Android / React Native", "<svg viewBox=\"0 0 24 24\"><rect x=\"7\" y=\"2\" width=\"10\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/></svg>", "بنيت QLink من الصفر", "Built QLink from scratch"], ["Supabase", "<svg viewBox=\"0 0 24 24\"><path d=\"M7 18a4 4 0 1 1 .6-7.96A5.5 5.5 0 0 1 18.3 12 3.5 3.5 0 0 1 17.5 18z\"/></svg>", "قاعدة بيانات وحسابات QLink", "QLink database and accounts"], ["Firebase", "<svg viewBox=\"0 0 24 24\"><circle cx=\"8\" cy=\"15\" r=\"4.5\"/><path d=\"M11.5 11.5L20 3M16 7l3 3\"/></svg>", "إشعارات ورسائل فورية", "Push and realtime messaging"]];
 let lang="ar";
 function render(){
  document.getElementById("projectGrid").innerHTML=projects.map(p=>
@@ -240,7 +258,7 @@ function render(){
  <a class="card-link" href="https://github.com/mosab7x987/${p.repo}" target="_blank" rel="noopener">${lang==="ar"?"افتح المشروع على GitHub ←":"Open on GitHub →"}</a></div></article>`).join("");
  document.getElementById("certGrid").innerHTML=certs.map(c=>
  `<div class="cert reveal in"><div class="issuer">${c[0]}</div><div class="name">${c[1]}</div><div class="note">${lang==="ar"?c[2]:c[3]}</div></div>`).join("");
- document.getElementById("skillGrid").innerHTML=skills.map(s=>`<span class="skill">${s}</span>`).join("");
+ document.getElementById("skillGrid").innerHTML=skills.map(s=>`<div class="skill-card reveal in"><div class="ic">${s[1]}</div><div class="sn">${s[0]}</div><div class="sd">${lang==="ar"?s[2]:s[3]}</div></div>`).join("");
 }
 function toggleLang(){
  lang=lang==="ar"?"en":"ar";
@@ -253,6 +271,34 @@ function toggleLang(){
 render();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function countUp(el){
+ const target=+el.dataset.count;
+ if(reduced){el.textContent=target;return;}
+ const t0=performance.now(),dur=1400;
+ function step(t){const k=Math.min(1,(t-t0)/dur);el.textContent=Math.round(target*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step);}
+ requestAnimationFrame(step);
+}
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){countUp(e.target);cio.unobserve(e.target);}}),{threshold:.4});
+document.querySelectorAll("[data-count]").forEach(el=>cio.observe(el));
+const roles={ar:["أبني أدوات أمنية","أختبرها بصرامة","أطوّر QLink","أصيد الثغرات"],en:["I build security tools","I test them hard","I develop QLink","I hunt vulnerabilities"]};
+let roleTimer=null;
+function startRoles(){
+ clearInterval(roleTimer);
+ const el=document.getElementById("roleText"),list=roles[lang];
+ if(reduced){el.textContent=list[0];return;}
+ let i=0,pos=0,del=false;
+ el.textContent="";
+ roleTimer=setInterval(()=>{
+  const word=list[i];
+  if(!del){pos++;el.textContent=word.slice(0,pos);if(pos===word.length){del=true;pos+=14;}}
+  else{pos--;if(pos<=word.length)el.textContent=word.slice(0,Math.max(0,pos));if(pos<=0){del=false;i=(i+1)%list.length;}}
+ },del?40:75);
+}
+startRoles();
+const _toggle=toggleLang;
+toggleLang=function(){_toggle();startRoles();};
 </script>
 </body>
 </html>
