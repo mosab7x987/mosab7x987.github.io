@@ -235,7 +235,7 @@ const skills=["Penetration Testing","LLM / AI Security","Threat Intelligence","I
 let lang="ar";
 function render(){
  document.getElementById("projectGrid").innerHTML=projects.map(p=>
- `<article class="card reveal in"><img class="cover" loading="lazy" alt="${p.name}" src="https://raw.githubusercontent.com/mosab7x987/${p.repo}/main/assets/cover.webp">
+ `<article class="card reveal in"><img class="cover" loading="lazy" alt="${p.name}" src="covers/${p.repo}.webp">
  <div class="card-body"><h3>${p.name}</h3><p>${lang==="ar"?p.ar:p.en}</p>
  <div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
  <a class="card-link" href="https://github.com/mosab7x987/${p.repo}" target="_blank" rel="noopener">${lang==="ar"?"افتح المشروع على GitHub ←":"Open on GitHub →"}</a></div></article>`).join("");
