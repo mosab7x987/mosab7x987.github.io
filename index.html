@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مصعب عمار الأحمد — Mosab Ammar Al Ahmed | Cybersecurity</title>
+<meta name="description" content="Mosab Ammar Al Ahmed — self-taught cybersecurity practitioner. Six open-source security tools, QLink Android app, Harvard CS50 Cybersecurity 10/10, Gray Swan Arena Winner's Circle.">
+<meta property="og:title" content="Mosab Ammar Al Ahmed — Cybersecurity">
+<meta property="og:description" content="Six open-source security tools. One Android social app. Built, tested, shipped.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2305070d'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='900' fill='%23ffffff' text-anchor='middle'%3EM%3C/text%3E%3Ccircle cx='78' cy='76' r='9' fill='%232f7bff'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#05070d;--bg2:#090d18;--card:rgba(255,255,255,.035);--line:rgba(255,255,255,.09);--text:#f4f7ff;--muted:#9aa7c2;--blue:#2f7bff;--sky:#38bdf8;--radius:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",Tahoma,Arial,sans-serif;overflow-x:hidden;line-height:1.7}
+body::before{content:"";position:fixed;inset:0;background:
+ radial-gradient(700px 420px at 85% -5%,rgba(47,123,255,.22),transparent 60%),
+ radial-gradient(600px 400px at 5% 30%,rgba(56,189,248,.10),transparent 60%),
+ radial-gradient(800px 500px at 50% 110%,rgba(47,123,255,.12),transparent 60%);pointer-events:none;z-index:0}
+.grid-bg{position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%);pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(5,7,13,.72);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1180px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{font-weight:900;font-size:1.25rem;letter-spacing:.5px;color:var(--text);text-decoration:none}
+.logo span{color:var(--blue)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:600}
+.nav-links a:hover{color:#fff}
+.lang-btn{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:7px 16px;cursor:pointer;font-weight:700;font-family:inherit}
+.lang-btn:hover{border-color:var(--blue)}
+.hero{padding:96px 0 70px;text-align:center}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(47,123,255,.45);background:rgba(47,123,255,.10);color:#bcd6ff;border-radius:999px;padding:6px 18px;font-size:.88rem;font-weight:700}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--sky);box-shadow:0 0 12px var(--sky);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-size:clamp(2.6rem,7.5vw,5.2rem);line-height:1.15;font-weight:900;margin:26px 0 8px}
+h1 .grad{background:linear-gradient(90deg,#fff 20%,var(--sky) 55%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-size:clamp(1.05rem,2.6vw,1.4rem);color:var(--muted);max-width:760px;margin:14px auto 0}
+.hero-sub b{color:#dbe7ff}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.btn{display:inline-block;padding:14px 30px;border-radius:14px;font-weight:800;text-decoration:none;font-size:1rem;transition:.25s}
+.btn-primary{background:linear-gradient(135deg,var(--blue),#1b5fe0);color:#fff;box-shadow:0 12px 34px rgba(47,123,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(47,123,255,.45)}
+.btn-ghost{border:1px solid var(--line);color:var(--text);background:var(--card)}
+.btn-ghost:hover{border-color:var(--blue);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:64px auto 0;max-width:980px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 12px}
+.stat .num{font-size:2.1rem;font-weight:900;color:#fff}
+.stat .num span{color:var(--sky)}
+.stat .lbl{color:var(--muted);font-size:.9rem;font-weight:600;margin-top:2px}
+section{padding:78px 0 10px}
+.sec-head{text-align:center;margin-bottom:44px}
+.sec-tag{color:var(--sky);font-weight:800;letter-spacing:2px;font-size:.82rem;text-transform:uppercase}
+h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:900;margin-top:8px}
+.sec-sub{color:var(--muted);max-width:680px;margin:10px auto 0}
+.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+.panel p{color:#c9d4ea;margin-bottom:14px;font-size:1.04rem}
+.panel p b{color:#fff}
+.term{background:#070b14;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-family:Consolas,Menlo,monospace;font-size:.88rem;direction:ltr;text-align:left}
+.term-bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.03)}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#2a3550}
+.term-bar i:first-child{background:var(--blue)}
+.term-body{padding:20px;color:#a9bdd9;line-height:1.9;white-space:pre-wrap;word-break:break-word}
+.term-body .p{color:var(--sky)} .term-body .ok{color:#7dd3fc} .term-body .w{color:#fff}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(47,123,255,.55);box-shadow:0 24px 50px rgba(0,0,0,.5)}
+.card img.cover{width:100%;height:158px;object-fit:cover;display:block;background:#0a1020}
+.card-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.22rem;font-weight:900;direction:ltr;text-align:start}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{font-size:.74rem;font-weight:700;color:#bcd6ff;border:1px solid rgba(47,123,255,.4);background:rgba(47,123,255,.09);padding:3px 10px;border-radius:999px;direction:ltr}
+.card-link{color:var(--sky);font-weight:800;text-decoration:none;font-size:.95rem}
+.card-link:hover{text-decoration:underline}
+.featured{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;background:linear-gradient(135deg,rgba(47,123,255,.14),rgba(255,255,255,.03));border:1px solid rgba(47,123,255,.4);border-radius:26px;overflow:hidden;margin-bottom:22px}
+.featured .f-media{display:flex;align-items:center;justify-content:center;padding:44px;background:radial-gradient(320px 320px at 50% 50%,rgba(47,123,255,.28),transparent 70%)}
+.featured .f-media img{width:168px;height:168px;border-radius:38px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.featured .f-body{padding:42px}
+.featured h3{font-size:2rem;font-weight:900}
+.featured p{color:#c9d4ea;margin:12px 0 18px}
+.feat-list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;transition:.25s}
+.cert:hover{border-color:rgba(47,123,255,.5)}
+.cert .issuer{color:var(--sky);font-size:.8rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;direction:ltr;text-align:start}
+.cert .name{font-weight:800;margin-top:5px;font-size:1rem}
+.cert .note{color:var(--muted);font-size:.87rem;margin-top:3px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:900px;margin:0 auto}
+.skill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:10px 20px;font-weight:700;font-size:.95rem;direction:ltr}
+.skill:hover{border-color:var(--blue);color:#bcd6ff}
+.contact{text-align:center;padding:90px 0 40px}
+.contact .panel{max-width:780px;margin:0 auto;padding:52px 34px;background:linear-gradient(160deg,rgba(47,123,255,.16),rgba(255,255,255,.03))}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem;position:relative;z-index:1}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.projects,.certs{grid-template-columns:repeat(2,1fr)}.about-grid,.featured{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.nav-links a{display:none}}
+@media(max-width:560px){.projects,.certs{grid-template-columns:1fr}.hero{padding:64px 0 50px}.featured .f-body{padding:30px 24px}.panel{padding:24px}}
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+<nav><div class="nav-in">
+<a class="logo" href="#">MOSAB<span>.</span></a>
+<div class="nav-links">
+<a href="#about" data-ar="من أنا" data-en="About">من أنا</a>
+<a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+<a href="#certs" data-ar="الشهادات" data-en="Certificates">الشهادات</a>
+<a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+<button class="lang-btn" id="langBtn" onclick="toggleLang()">English</button>
+</div></div></nav>
+
+<div class="wrap">
+<header class="hero">
+<div class="badge"><i></i><span data-ar="ممارس أمن سيبراني — علّم نفسه بنفسه" data-en="Self-taught cybersecurity practitioner">ممارس أمن سيبراني — علّم نفسه بنفسه</span></div>
+<h1><span data-ar="مصعب عمار" data-en="Mosab Ammar">مصعب عمار</span><br><span class="grad" data-ar="الأحمد" data-en="Al Ahmed">الأحمد</span></h1>
+<p class="hero-sub" data-ar="أبني أدوات أمنية حقيقية وأختبرها بصرامة: <b>ست أدوات مفتوحة المصدر</b> على GitHub، وتطبيق تواصل أندرويد كامل، وترتيب <b>740 عالمياً</b> في منافسات أمن الذكاء الاصطناعي." data-en="I build real security tools and test them hard: <b>six open-source tools</b> on GitHub, a complete Android social app, and a <b>#740 global rank</b> in AI red-teaming competition.">أبني أدوات أمنية حقيقية وأختبرها بصرامة: <b>ست أدوات مفتوحة المصدر</b> على GitHub، وتطبيق تواصل أندرويد كامل، وترتيب <b>740 عالمياً</b> في منافسات أمن الذكاء الاصطناعي.</p>
+<div class="cta">
+<a class="btn btn-primary" href="#projects" data-ar="شاهد أعمالي" data-en="See my work">شاهد أعمالي</a>
+<a class="btn btn-ghost" href="https://github.com/mosab7x987" target="_blank" rel="noopener">GitHub — mosab7x987</a>
+</div>
+<div class="stats">
+<div class="stat reveal"><div class="num">6</div><div class="lbl" data-ar="أدوات أمنية منشورة" data-en="Published security tools">أدوات أمنية منشورة</div></div>
+<div class="stat reveal"><div class="num">482</div><div class="lbl" data-ar="اختباراً آلياً ناجحاً" data-en="Passing automated tests">اختباراً آلياً ناجحاً</div></div>
+<div class="stat reveal"><div class="num">10<span>/10</span></div><div class="lbl" data-ar="مشروع هارفارد CS50 الختامي" data-en="Harvard CS50 final project">مشروع هارفارد CS50 الختامي</div></div>
+<div class="stat reveal"><div class="num">#740</div><div class="lbl" data-ar="الترتيب العالمي — Gray Swan" data-en="Global rank — Gray Swan">الترتيب العالمي — Gray Swan</div></div>
+</div>
+</header>
+</div>
+
+<div class="wrap">
+<section id="about">
+<div class="sec-head reveal"><div class="sec-tag">About</div>
+<h2 data-ar="من أنا" data-en="Who I am">من أنا</h2></div>
+<div class="about-grid">
+<div class="panel reveal">
+<p data-ar="أنا مصعب، عمري 23 سنة. لم آتِ من جامعة: تعليمي المدرسي توقف عند الشهادة الإعدادية السورية، وكل ما بعدها بنيته بنفسي، دورة بعد دورة ومشروعاً بعد مشروع." data-en="I am Mosab, 23 years old. I did not come through a university: my schooling ended at the Syrian ninth grade, and everything after that I built myself, course by course and project by project.">أنا مصعب، عمري 23 سنة. لم آتِ من جامعة: تعليمي المدرسي توقف عند الشهادة الإعدادية السورية، وكل ما بعدها بنيته بنفسي، دورة بعد دورة ومشروعاً بعد مشروع.</p>
+<p data-ar="أنجزت <b>CS50 Cybersecurity من هارفارد</b> بمشروع ختامي نال <b>10/10</b>، وأحمل شهادات من Cisco وRed Team Leaders وarcX في اختبار الاختراق وأمن نماذج الذكاء الاصطناعي واستخبارات التهديدات." data-en="I completed <b>Harvard's CS50 Cybersecurity</b> with a final project scored <b>10/10</b>, and I hold credentials from Cisco, Red Team Leaders and arcX in penetration testing, LLM security and threat intelligence.">أنجزت <b>CS50 Cybersecurity من هارفارد</b> بمشروع ختامي نال <b>10/10</b>، وأحمل شهادات من Cisco وRed Team Leaders وarcX في اختبار الاختراق وأمن نماذج الذكاء الاصطناعي واستخبارات التهديدات.</p>
+<p data-ar="فلسفتي بسيطة وصارمة: <b>أدوات حقيقية، نتائج صادقة، وحدود موثقة بدل إخفائها</b>. كل أداة أنشرها تأتي باختباراتها وأرقام قياسها ونقاط عماها معلنة." data-en="My philosophy is simple and strict: <b>real tools, honest results, limits documented instead of hidden</b>. Every tool I publish ships with its tests, its measured numbers and its blind spots declared.">فلسفتي بسيطة وصارمة: <b>أدوات حقيقية، نتائج صادقة، وحدود موثقة بدل إخفائها</b>. كل أداة أنشرها تأتي باختباراتها وأرقام قياسها ونقاط عماها معلنة.</p>
+</div>
+<div class="term reveal"><div class="term-bar"><i></i><i></i><i></i></div>
+<div class="term-body"><span class="p">mosab@security</span>:~$ whoami
+<span class="w">Mosab Ammar Al Ahmed</span>
+<span class="p">mosab@security</span>:~$ ./run --all-tools
+<span class="ok">[ok]</span> 6 tools · 482 tests passing
+<span class="ok">[ok]</span> HTML / JSON / SARIF reports
+<span class="ok">[ok]</span> zero dependencies · pure Python
+<span class="p">mosab@security</span>:~$ rank --gray-swan
+<span class="w">Winner's Circle · #740 global</span></div></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="sec-head reveal"><div class="sec-tag">Projects</div>
+<h2 data-ar="أعمالي" data-en="My work">أعمالي</h2>
+<p class="sec-sub" data-ar="كل مشروع هنا حقيقي ومنشور وقابل للتجربة الآن. لا أرقام وهمية ولا وعود فارغة." data-en="Every project here is real, published and runnable today. No fake numbers, no empty promises.">كل مشروع هنا حقيقي ومنشور وقابل للتجربة الآن. لا أرقام وهمية ولا وعود فارغة.</p></div>
+
+<div class="featured reveal">
+<div class="f-media"><img src="qlink-icon.png" alt="QLink"></div>
+<div class="f-body">
+<div class="sec-tag">Android App</div>
+<h3>QLink</h3>
+<p data-ar="تطبيق تواصل اجتماعي أندرويد بنيته من الصفر: رسائل مشفرة من الطرف إلى الطرف، مكالمات صوت وفيديو، مجموعات، قصص وريلز، ألعاب مع الأصدقاء، ومساعد ذكاء اصطناعي داخل التطبيق. بثلاث لغات: العربية والإنجليزية والكردية." data-en="An Android social app I built from scratch: end-to-end encrypted messaging, voice and video calls, groups, stories and reels, friend games, and an in-app AI assistant. In Arabic, English and Kurmanji.">تطبيق تواصل اجتماعي أندرويد بنيته من الصفر: رسائل مشفرة من الطرف إلى الطرف، مكالمات صوت وفيديو، مجموعات، قصص وريلز، ألعاب مع الأصدقاء، ومساعد ذكاء اصطناعي داخل التطبيق. بثلاث لغات: العربية والإنجليزية والكردية.</p>
+<div class="feat-list"><span class="tag">E2E Encryption</span><span class="tag">Voice / Video Calls</span><span class="tag">Groups</span><span class="tag">Reels</span><span class="tag">AI Assistant</span><span class="tag">AR · EN · Kurmanji</span></div>
+<a class="btn btn-primary" href="https://mosab7x987.github.io/qlink-download/" target="_blank" rel="noopener" data-ar="حمّل QLink" data-en="Download QLink">حمّل QLink</a>
+</div></div>
+
+<div class="projects" id="projectGrid"></div>
+</section>
+
+<section id="certs">
+<div class="sec-head reveal"><div class="sec-tag">Certificates</div>
+<h2 data-ar="شهاداتي" data-en="Certificates">شهاداتي</h2>
+<p class="sec-sub" data-ar="تعليم ذاتي موثق بشهادات من جهات معروفة، فوقه مشاريع منشورة تثبت المهارة عملياً." data-en="Self-directed learning documented by known issuers, backed by published projects that prove the skill in practice.">تعليم ذاتي موثق بشهادات من جهات معروفة، فوقه مشاريع منشورة تثبت المهارة عملياً.</p></div>
+<div class="certs" id="certGrid"></div>
+</section>
+
+<section id="skills">
+<div class="sec-head reveal"><div class="sec-tag">Skills</div>
+<h2 data-ar="مهاراتي" data-en="Skills">مهاراتي</h2></div>
+<div class="skills reveal" id="skillGrid"></div>
+</section>
+
+<section id="contact" class="contact">
+<div class="panel reveal">
+<div class="sec-tag">Contact</div>
+<h2 data-ar="لنبنِ شيئاً قوياً" data-en="Let's build something strong">لنبنِ شيئاً قوياً</h2>
+<p style="color:var(--muted);margin:14px auto 28px;max-width:560px" data-ar="أدواتي مفتوحة المصدر على GitHub، وتطبيقي جاهز للتحميل. للتعاون أو العمل، راسلني مباشرة." data-en="My tools are open source on GitHub and my app is ready to download. For collaboration or work, reach me directly.">أدواتي مفتوحة المصدر على GitHub، وتطبيقي جاهز للتحميل. للتعاون أو العمل، راسلني مباشرة.</p>
+<div class="cta" style="margin-top:0">
+<a class="btn btn-primary" href="https://github.com/mosab7x987" target="_blank" rel="noopener">GitHub</a>
+<a class="btn btn-ghost" href="mailto:mosabalahmed69@gmail.com">mosabalahmed69@gmail.com</a>
+</div></div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<span data-ar="مصعب عمار الأحمد — بُنيت هذه الصفحة ونُشرت بأدواتي الخاصة. كل الأرقام هنا حقيقية وقابلة للتحقق." data-en="Mosab Ammar Al Ahmed — built and published with my own tooling. Every number here is real and verifiable.">مصعب عمار الأحمد — بُنيت هذه الصفحة ونُشرت بأدواتي الخاصة. كل الأرقام هنا حقيقية وقابلة للتحقق.</span>
+</div></footer>
+
+<script>
+const projects=[
+{name:"APEX",repo:"apex",ar:"منصة هجومية لصيادي الثغرات: استطلاع، صيد ثغرات، ربط سلاسل هجوم، وتقارير جاهزة لمنصات المكافآت.",en:"Offensive platform for bug bounty hunters: recon, vulnerability hunting, attack-chain correlation and bounty-ready reports.",tags:["Python","Recon","Attack Chains","SARIF"]},
+{name:"AgentRedTeam",repo:"agentredteam",ar:"إطار اختبار فرق حمراء لوكلاء الذكاء الاصطناعي: مكتبة هجمات حقن الأوامر، قياس مرونة، وتقارير HTML وJSON.",en:"Red-team harness for LLM agents: prompt-injection attack library, resilience scoring, HTML and JSON reports.",tags:["Python","LLM Security","Prompt Injection"]},
+{name:"APK Auditor",repo:"apk-auditor",ar:"مدقق أمن تطبيقات أندرويد: المانيفست، الأذونات، المكونات المكشوفة، الأسرار المدمجة، والتشفير الضعيف.",en:"Android APK security auditor: manifest, permissions, exported components, hardcoded secrets and weak crypto.",tags:["Python","Android","Static Analysis"]},
+{name:"JS Secret Hunter",repo:"js-secret-hunter",ar:"صياد أسرار في ملفات JavaScript: مفاتيح وتوكنات ونقاط داخلية مكشوفة، بتقارير مصنفة ومحجوبة الأسرار.",en:"Secret hunter for JavaScript: exposed keys, tokens and internal endpoints, with redacted scored reports.",tags:["Python","Secrets","Web"]},
+{name:"CSRF Hunter",repo:"csrf-hunter",ar:"مدقق CSRF: اكتشاف النماذج، فحص التوكن وSameSite وOrigin، وتوليد إثبات مفهوم HTML جاهز.",en:"CSRF auditor: form discovery, token, SameSite and Origin checks, and ready HTML proof-of-concept generation.",tags:["Python","CSRF","Web"]},
+{name:"SentinelScope",repo:"sentinelscope",ar:"ماسح وضعية أمن الويب بتقارير مصنفة HTML وJSON، بلا أي اعتماديات خارجية.",en:"Web security posture scanner with scored HTML and JSON reports, zero external dependencies.",tags:["Python","Web Security","Reports"]}
+];
+const certs=[
+["Harvard CS50","CS50 Cybersecurity","المشروع الختامي 10/10 — ناجح رسمياً","Final project 10/10 — official pass"],
+["Cisco Networking Academy","Ethical Hacker","اختبار اختراق منهجي","Methodological penetration testing"],
+["Cisco Networking Academy","Networking Basics","أساسيات الشبكات","Network fundamentals"],
+["Cisco Networking Academy","Introduction to Cybersecurity","مدخل الأمن السيبراني","Cybersecurity foundations"],
+["Red Team Leaders","Certified LLM Security Professional","أمن نماذج اللغة الكبيرة","LLM security"],
+["Red Team Leaders","Master in Prompt Engineering and AI","هندسة الأوامر والذكاء الاصطناعي","Prompt engineering and AI"],
+["arcX","Cyber Threat Intelligence 101","محلل استخبارات تهديدات — تأسيسي","Foundation threat intelligence analyst"],
+["SyberX Fortress Academy","Incident Response","التعامل مع الحوادث السيبرانية والاستجابة لها","Cyber incident handling and response"],
+["SyberX Fortress Academy","ISO/IEC 27001 Lead Implementer","كبير منفذي نظام إدارة أمن المعلومات","Information security management"],
+["NetRiders","OT Cybersecurity Foundations","أمن التقنيات التشغيلية","Operational technology security"],
+["Huawei Talent","Computer Networks (CRA)","شبكات الحاسوب","Computer networks"],
+["Manara","AWS AI Practitioner Path","مسار ممارس الذكاء الاصطناعي على AWS","AWS AI practitioner learning path"],
+["Dubai Future Foundation","1 Million Prompters","مليون خبير أوامر الذكاء الاصطناعي","One Million Prompters initiative"],
+["Gray Swan Arena","Winner's Circle — #740 Global","منافسة عالمية في أمن الذكاء الاصطناعي","Global AI red-teaming competition"]
+];
+const skills=["Penetration Testing","LLM / AI Security","Threat Intelligence","Incident Response","Android Security","Python","C++","Web Security","Network Security","ISO/IEC 27001","Prompt Engineering","React Native","TypeScript"];
+let lang="ar";
+function render(){
+ document.getElementById("projectGrid").innerHTML=projects.map(p=>
+ `<article class="card reveal in"><img class="cover" loading="lazy" alt="${p.name}" src="https://raw.githubusercontent.com/mosab7x987/${p.repo}/main/assets/cover.webp">
+ <div class="card-body"><h3>${p.name}</h3><p>${lang==="ar"?p.ar:p.en}</p>
+ <div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+ <a class="card-link" href="https://github.com/mosab7x987/${p.repo}" target="_blank" rel="noopener">${lang==="ar"?"افتح المشروع على GitHub ←":"Open on GitHub →"}</a></div></article>`).join("");
+ document.getElementById("certGrid").innerHTML=certs.map(c=>
+ `<div class="cert reveal in"><div class="issuer">${c[0]}</div><div class="name">${c[1]}</div><div class="note">${lang==="ar"?c[2]:c[3]}</div></div>`).join("");
+ document.getElementById("skillGrid").innerHTML=skills.map(s=>`<span class="skill">${s}</span>`).join("");
+}
+function toggleLang(){
+ lang=lang==="ar"?"en":"ar";
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.getElementById("langBtn").textContent=lang==="ar"?"English":"العربية";
+ document.querySelectorAll("[data-ar]").forEach(el=>{el.innerHTML=el.dataset[lang];});
+ render();
+}
+render();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("in")}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
