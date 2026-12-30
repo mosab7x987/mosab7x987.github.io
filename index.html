@@ -95,6 +95,12 @@ h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:900;margin-top:8px}
 footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text-align:center;color:var(--muted);font-size:.9rem;position:relative;z-index:1}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
+.ardam-wrap{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0 auto 8px}
+.ardam{width:148px;height:148px;object-fit:cover;border-radius:50%;border:3px solid rgba(47,123,255,.65);box-shadow:0 24px 60px rgba(47,123,255,.35),0 18px 40px rgba(0,0,0,.6);animation:ardamFloat 4.2s ease-in-out infinite}
+.ardam-cap{color:var(--muted);font-size:.86rem;font-weight:700}
+.ardam-cap b{color:#bcd6ff}
+@keyframes ardamFloat{0%,100%{transform:translateY(0) rotate(-2.5deg)}50%{transform:translateY(-14px) rotate(2.5deg)}}
+@media(prefers-reduced-motion:reduce){.ardam{animation:none}.badge i{animation:none}html{scroll-behavior:auto}}
 @media(max-width:900px){.projects,.certs{grid-template-columns:repeat(2,1fr)}.about-grid,.featured{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.nav-links a{display:none}}
 @media(max-width:560px){.projects,.certs{grid-template-columns:1fr}.hero{padding:64px 0 50px}.featured .f-body{padding:30px 24px}.panel{padding:24px}}
 </style>
@@ -113,6 +119,8 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;text
 
 <div class="wrap">
 <header class="hero">
+<div class="ardam-wrap"><img class="ardam" src="ardam.webp" alt="اردام — مساعد مصعب" width="148" height="148">
+<div class="ardam-cap"><b>اردام</b> · <span data-ar="مساعد مصعب، بناه وربّاه على ذوقه" data-en="Mosab's assistant, built to his taste">مساعد مصعب، بناه وربّاه على ذوقه</span></div></div>
 <div class="badge"><i></i><span data-ar="ممارس أمن سيبراني — علّم نفسه بنفسه" data-en="Self-taught cybersecurity practitioner">ممارس أمن سيبراني — علّم نفسه بنفسه</span></div>
 <h1><span data-ar="مصعب عمار" data-en="Mosab Ammar">مصعب عمار</span><br><span class="grad" data-ar="الأحمد" data-en="Al Ahmed">الأحمد</span></h1>
 <p class="hero-sub" data-ar="أبني أدوات أمنية حقيقية وأختبرها بصرامة: <b>ست أدوات مفتوحة المصدر</b> على GitHub، وتطبيق تواصل أندرويد كامل، وترتيب <b>740 عالمياً</b> في منافسات أمن الذكاء الاصطناعي." data-en="I build real security tools and test them hard: <b>six open-source tools</b> on GitHub, a complete Android social app, and a <b>#740 global rank</b> in AI red-teaming competition.">أبني أدوات أمنية حقيقية وأختبرها بصرامة: <b>ست أدوات مفتوحة المصدر</b> على GitHub، وتطبيق تواصل أندرويد كامل، وترتيب <b>740 عالمياً</b> في منافسات أمن الذكاء الاصطناعي.</p>
